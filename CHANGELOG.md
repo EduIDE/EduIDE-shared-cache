@@ -8,4 +8,5 @@
 
 ### Fixes
 
+- OpenTelemetry Go modules updated to 1.47.0 (otel/trace and otel/sdk advisories). This raises the required Go version to 1.26, so the Dockerfile and the Go checks use it.
 - A push to `main` no longer overwrites the `gradle-cache:X.Y.Z` image of an already published chart. Only a release writes the version tag.
