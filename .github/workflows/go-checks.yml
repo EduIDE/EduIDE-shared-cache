@@ -26,7 +26,7 @@ jobs:
         uses: actions/setup-go@v5
         with:
           # Same Go as the builder stage in src/Dockerfile.
-          go-version: '1.25'
+          go-version: '1.26'
           cache-dependency-path: src/go.sum
 
       - name: go vet
